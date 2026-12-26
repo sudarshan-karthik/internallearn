@@ -9,6 +9,7 @@ public class day_1_runner {
         employee employee2 = new employee(900L,"palani","palani@com");
 
         System.out.println(employee1.getEmail());
+               System.out.println(employee1.getEmail());
         employee1=employee2;
         System.out.println(employee1.getEmail());
         employee2.setEmail("vivky @ gmailcom");
